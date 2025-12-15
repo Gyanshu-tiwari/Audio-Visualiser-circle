@@ -1,0 +1,10 @@
+/* Basic dark background and centering */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+body {
+  background: #000;
+  color: #fff;
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
